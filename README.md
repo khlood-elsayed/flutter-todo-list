@@ -1,17 +1,57 @@
-# to_do_app
+# To-Do List App 📝
 
-A new Flutter project.
+A simple and user-friendly To-Do List application built with Flutter. It helps users organize their daily tasks, track completed tasks, and manage their to-do lists.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+- **Add Tasks:** Add new tasks to your to-do list.
+- **Mark as Completed:** Check tasks when they are completed.
+- **Delete Tasks:** Swipe to delete unwanted tasks.
+- **Task Counter:** Track the number of completed and total tasks.
+- **Local Storage:** Save tasks using SharedPreferences so they remain available even after closing the app.
+- **Input Validation:** Prevent adding empty tasks.
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Technologies Used
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- SharedPreferences
+- JSON Serialization
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📱 Screenshots
+
+\<p align="center">   \<img src="screenshots/Screenshot%202026-12-28%20233046.png" width="45%" alt="To-Do List Home Screen"/>   \<img src="screenshots/Screenshot%202026-12-28%20233107.png" width="45%" alt="To-Do List Add Task"/> \</p>
+
+## 🚀 Getting Started
+
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd to_do_app
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
+## 💾 Data Storage
+
+The application uses SharedPreferences for local data persistence. Tasks are converted into JSON strings before being saved and restored when the application starts.
+
+## 👩‍💻 Developer
+
+**Khlood Elzoghpy**

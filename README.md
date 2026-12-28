@@ -20,7 +20,9 @@ A simple and user-friendly To-Do List application built with Flutter. It helps u
 
 ## 📱 Screenshots
 
-\<p align="center">   \<img src="screenshots/Screenshot%202026-12-28%20233046.png" width="45%" alt="To-Do List Home Screen"/>   \<img src="screenshots/Screenshot%202026-12-28%20233107.png" width="45%" alt="To-Do List Add Task"/> \</p>
+![Home Screen](screenshots/Screenshot%202026-12-28%20233046.png)
+
+![Add Task Screen](screenshots/Screenshot%202026-12-28%20233107.png)
 
 ## 🚀 Getting Started
 
